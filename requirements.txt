@@ -1,0 +1,23 @@
+# GLP-1 Spine Surgery Analysis - Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# Data handling
+pandas>=2.0.0
+numpy>=1.24.0
+openpyxl>=3.1.0           # Excel file reading
+msoffcrypto-tool>=5.0.0   # Encrypted Excel file support
+
+# Statistical analysis
+scipy>=1.10.0             # Statistical tests
+statsmodels>=0.14.0       # Odds ratios, confidence intervals
+
+# Visualization
+plotly>=5.18.0            # Interactive charts for HTML report
+kaleido>=0.2.1            # Static image export from Plotly
+
+# Report generation
+jinja2>=3.1.0             # HTML templating
+
+# Development/Testing (optional)
+pytest>=7.0.0             # Unit testing
+black>=23.0.0             # Code formatting

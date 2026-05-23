@@ -1,0 +1,14 @@
+Epic Cosmos craniotomy-cohort raw exports — converted to CSV.
+
+Source directory: /Users/dhirajpangal/Downloads/GLP-1 Craniotomy
+File count: 7
+Encryption: AES-256 (WinZip AES-2). Password = same as the original Cosmos export.
+
+Contents:
+  - GLP Crani Bowel.csv                                      rows=67  cols=6
+  - GLP Crani CAUTI.csv                                      rows=67  cols=6
+  - GLP Crani Death.csv                                      rows=67  cols=5
+  - GLP Crani PNA.csv                                        rows=67  cols=6
+  - GLP Crani Sepsis.csv                                     rows=67  cols=6
+  - GLP Crani VTE.csv                                        rows=67  cols=6
+  - GLP Crani Wound&#x3a;CSF Leak.csv                        rows=67  cols=6
